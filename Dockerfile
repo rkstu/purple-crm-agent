@@ -20,6 +20,9 @@ COPY --chown=agent:agent uv.lock ./
 # Copy source code
 COPY --chown=agent:agent src src
 
+# Copy database files
+COPY --chown=agent:agent data data
+
 # Install dependencies
 RUN uv sync --locked
 
